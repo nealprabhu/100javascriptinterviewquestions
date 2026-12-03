@@ -1,0 +1,18 @@
+Small example for call, bind and apply
+
+let obj1 ={
+    name : "Prabhu",
+} 
+
+function greetMessage(mssge) {
+    console.log(`${mssge} ${this.name}`);
+}
+
+CALL:
+greetMessage.call(obj1, "Hey")
+APPLY:
+greetMessage.apply(obj1, ["Heyooo"])
+BIND:
+const grr = greetMessage.bind(obj1)
+grr("Hey there")
+
