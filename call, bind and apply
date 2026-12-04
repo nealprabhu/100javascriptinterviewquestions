@@ -16,3 +16,27 @@ BIND:
 const grr = greetMessage.bind(obj1)
 grr("Hey there")
 
+
+Polyfill CALL
+
+Function.prototype.myCall = function (obj = {}, ...args) {
+    if (typeof this !== 'function') {
+        throw new Error('Not a function');
+    }
+    obj.fn = this;
+    obj.fn(...args);
+
+    }
+    
+}
+
+Polyfill APPLY
+
+Function.prototype.myapply = function (obj = {}, ...args) {
+    if(!Array.isArray(...args)){
+        throw new Error('TypeError: Not an array');
+    }
+    obj.fn = this;
+    obj.fn(...args);
+}
+
