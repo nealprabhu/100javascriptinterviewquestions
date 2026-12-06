@@ -1,0 +1,64 @@
+🚀 Interview Experience – Incedo | L1 Technical Round | Senior React Developer
+
+Recently, I attended an L1 Technical Interview at Incedo for the Senior React Developer position.
+
+The interview lasted more than one hour and focused on practical coding, JavaScript, React, Redux, TypeScript, GraphQL, and frontend architecture.
+
+Sharing some questions discussed during the interview:
+
+💻 Coding Questions
+
+1. Write a function to compare two nested objects and identify changed properties.
+2. Find the first non-repeating character in a string.
+3. Find the second-highest salary from an array of employee objects.
+
+⚡ JavaScript
+
+4. Explain Event Loop, Microtasks, and Macrotasks.
+5. What are closures and their practical use cases?
+6. Explain Promise.all(), async/await, and Promise handling.
+7. How does "this" behave when functions are passed as callbacks?
+8. Explain shallow copy vs deep copy.
+9. What are debouncing and throttling?
+
+⚛️ React.js
+
+10. How do you prevent unnecessary API calls during search and handle outdated responses?
+11. How do you avoid prop drilling and unnecessary re-renders?
+12. How do you preserve form data and filters across navigation?
+13. How do you prevent memory leaks caused by event listeners?
+14. How do you design responsive layouts using Flexbox and CSS Grid?
+15. How do you maintain alignment in dynamic forms?
+16. How do you test reusable components using Storybook?
+
+🔄 Redux
+
+17. How do you optimize Redux selectors and prevent unnecessary re-renders?
+18. Explain Redux Toolkit architecture.
+19. How do you manage asynchronous API calls and caching?
+20. How does Redux Persist work?
+
+🔷 TypeScript
+
+21. How do Generics improve reusability?
+22. How do you define strongly typed API responses?
+23. What are Discriminated Unions?
+24. Explain TypeScript Utility Types.
+
+🌐 GraphQL & Apollo Client
+
+25. How do you combine multiple API requests into one GraphQL query?
+26. How do you resolve Apollo Client cache inconsistencies?
+27. How do you handle partial data along with errors?
+28. How would you integrate multiple CMS platforms into one React frontend?
+29. How would you design CMS abstraction with caching and error handling?
+
+🎯 Key Takeaway
+
+The interview focused on practical implementation, problem-solving, performance optimization, and scalable frontend architecture.
+
+It was a great learning experience. The interview went well from my side.
+
+Now hoping for the best! 🤞
+
+Sharing these questions to help fellow developers prepare for similar opportunities. Feel free to share your interview experiences and additional questions.
