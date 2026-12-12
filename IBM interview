@@ -1,0 +1,32 @@
+𝗣𝗵𝗼𝗻𝗲 𝗦𝗰𝗿𝗲𝗲𝗻𝗶𝗻𝗴 𝗥𝗼𝘂𝗻𝗱
+-Quick discussion on profile, React experience, and UI projects
+
+𝟭𝘀𝘁 𝗥𝗼𝘂𝗻𝗱 (𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗖𝗼𝗱𝗶𝗻𝗴 – High-Value IBM Questions)
+-Write a function to debounce an API call and integrate it inside a React           search component
+-Build a custom hook (useFetch) with cancellation logic using AbortController
+-DOM + JS: Implement a dynamic table with sorting & pagination without using libraries
+-Topics discussed:
+ • React Fiber & rendering phases
+ • Virtual DOM diffing and reconciliation
+ • Optimising re-renders using memo, useCallback, and useMemo
+ • Deep dive into Event Loop, microtasks vs macrotasks
+
+𝟮𝗻𝗱 𝗥𝗼𝘂𝗻𝗱 (𝗧𝗲𝗰𝗵 𝗟𝗲𝗮𝗱 𝗗𝗶𝘀𝗰𝘂𝘀𝘀𝗶𝗼𝗻 – Real IBM Scenarios)
+-Full architecture discussion of a complex UI project (component structure, state strategy, performance constraints)
+-How large-scale apps handle state: Redux vs Context vs Recoil
+-Rendering 10k+ records efficiently using windowing (React Virtualized)
+Live coding:
+-Build a dashboard widget showing “Top 5 performing items” with sorting and API polling
+ -Use useEffect cleanup to manage intervals
+ - Handle API failures + retries gracefully
+-Discussed bundling: Webpack optimisations, tree-shaking, code splitting, lazy loading
+
+𝗠𝗮𝗻𝗮𝗴𝗲𝗿𝗶𝗮𝗹 𝗥𝗼𝘂𝗻𝗱
+-Cross-functional collaboration with backend, designers, and QA
+-Handling performance issues and accessibility requirements in production apps
+-Discussion on ownership, communication, and delivering UI features under tight deadlines
+
+[ ⚫  I haven’t included the DSA questions due to LinkedIn’s post character limit. I’ll publish a separate post covering the DSA rounds soon.]
+
+𝗜 𝗵𝗮𝘃𝗲 𝗽𝗿𝗲𝗽𝗮𝗿𝗲𝗱 𝗜𝗻𝘁𝗲𝗿𝘃𝗶𝗲𝘄 𝗣𝗿𝗲𝗽𝗮𝗿𝗮𝘁𝗶𝗼𝗻 𝗚𝘂𝗶𝗱𝗲 𝗳𝗼𝗿 𝗙𝗿𝗼𝗻𝘁𝗲𝗻𝗱 𝗘𝗻𝗴𝗶𝗻𝗻𝗲𝗿𝘀.
+covering JavaScript, React, Next.js, System Design, and more.
