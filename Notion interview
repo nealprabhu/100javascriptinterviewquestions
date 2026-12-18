@@ -1,0 +1,31 @@
+Notion 𝐅𝐫𝐨𝐧𝐭𝐞𝐧𝐝 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 𝐈𝐧𝐭𝐞𝐫𝐯𝐢𝐞𝐰 𝐄𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 | 𝟓𝟎 𝐋𝐏𝐀 | 𝐇𝐲𝐝𝐞𝐫𝐚𝐛𝐚𝐝
+
+I recently came across a Notion interview experience worth studying.
+
+Notion's process mirrors how they build their product, practical and collaborative. No puzzle-site algorithms, thankfully. For experienced roles the loop runs about five weeks: a frontend-heavy coding screen, then an onsite with React coding, a data-structures round, system design, and a manager conversation.
+
+𝐂𝐨𝐦𝐩𝐞𝐧𝐬𝐚𝐭𝐢𝐨𝐧 𝐝𝐢𝐬𝐜𝐮𝐬𝐬𝐞𝐝: ~𝟓𝟎 𝐋𝐏𝐀 (𝐩𝐫𝐞𝐯𝐢𝐨𝐮𝐬 𝐂𝐓𝐂 ~𝟐𝟖 𝐋𝐏𝐀)
+𝐅𝐢𝐧𝐚𝐥 𝐨𝐮𝐭𝐜𝐨𝐦𝐞: 𝐑𝐞𝐣𝐞𝐜𝐭𝐞𝐝 𝐚𝐭 𝐭𝐡𝐞 𝐟𝐢𝐧𝐚𝐥 𝐫𝐨𝐮𝐧𝐝
+
+𝐈𝐧𝐭𝐞𝐫𝐯𝐢𝐞𝐰 𝐏𝐫𝐨𝐜𝐞𝐬𝐬
+• Round 1: Technical Screen, Collapsible JSON Viewer (~1 hour)
+• Round 2: Onsite Coding, A Task Row Component (~45 minutes)
+• Round 3: Data Structures & Algorithms (~45 minutes)
+• Round 4: System Design (~1 hour)
+• Round 5: Manager / Cross-Functional (~30-45 minutes)
+• …
+
+𝐑𝐨𝐮𝐧𝐝 𝟏: 𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐒𝐜𝐫𝐞𝐞𝐧
+Duration: ~1 hour.
+
+• Render a JSON object prettily with collapse/expand on every nested object
+• The whole game is recursion, a component that renders itself
+• Array.isArray vs typeof, the null trap
+• aria-expanded on every toggle
+
+𝐑𝐨𝐮𝐧𝐝 𝟐: 𝐎𝐧𝐬𝐢𝐭𝐞 𝐂𝐨𝐝𝐢𝐧𝐠, 𝐀 𝐓𝐚𝐬𝐤 𝐑𝐨𝐰 𝐂𝐨𝐦𝐩𝐨𝐧𝐞𝐧𝐭
+Duration: ~45 minutes.
+
+• A TaskRow that edits its title inline on double-click
+• Cycle status on a button click
+• Normalized state shape for the list
